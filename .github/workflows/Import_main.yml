@@ -50,7 +50,7 @@ jobs:
         shell: pwsh
         env:
           CLIENT_SECRET: ${{ secrets.PARACTICE_PIPELINE }}
-          TEST_ENVIRONMENT_URL: ${{ secrets.TEST_ENVIRONMENT_URL }}
+          TEST_ENVIRONMENT_URL: 'https://org0275bbcd.crm8.dynamics.com'
         run: |
           pac auth create --url $env:TEST_ENVIRONMENT_URL `
             --applicationId $env:CLIENT_ID `
