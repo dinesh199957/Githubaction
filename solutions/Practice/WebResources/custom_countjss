@@ -1,0 +1,37 @@
+var CustomFieldCounter = window.CustomFieldCounter || {};
+
+(function () {
+    // This handler must be bound to the Field's OnChange event
+    this.handleFieldOnChange = function (executionContext) {
+        // 1. Get the Form Context
+        var formContext = executionContext.getFormContext();
+        
+        // 2. Read the text field value and calculate its character length
+        // (Replace "description" with your actual logical column name)
+        var textFieldValue = formContext.getAttribute("custom_description").getValue() || "";
+        var characterLength = textFieldValue.length;
+       formContext.getAttribute("custom_desccharcount").setValue(characterLength);
+      formContext.getAttribute("custom_desccharcount").setSubmitMode("always");
+
+        // 3. Access the HTML Web Resource control on the form
+        // (Replace "WebResource_Counter" with the Name you gave the control on your Form layout)
+        var webResourceControl = formContext.getControl("count");
+
+        if (webResourceControl) {
+            // 4. Use the modern getContentWindow Promise to interact with the HTML document safely
+            webResourceControl.getContentWindow().then(
+                function (contentWindow) {
+
+console.log("BRIDGE SUCCESS: Main JS successfully found the HTML iframe window context!");
+                    // Call the global function inside the HTML web resource
+                    if (typeof contentWindow.updateCountDisplay === "function") {
+                        contentWindow.updateCountDisplay(characterLength);
+                    }
+                },
+                function (error) {
+                    console.error("Failed to fetch HTML Web Resource window context: ", error);
+                }
+            );
+        }
+    };
+}).call(CustomFieldCounter);

@@ -1,0 +1,7 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<EntityDataSource EntityDataSourceId="{cba72141-0ceb-431e-a582-a4cd544c7f6f}" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Name>VCP_DS_78a7d72b-8aa3-4ea2-90b1-eb6a71db3103</Name>
+  <ConnectionDefinition>%7B%0D%0A++%22ConnectorDataSource%22%3A+%22cba72141-0ceb-431e-a582-a4cd544c7f6f%22%2C%0D%0A++%22DatasetValue%22%3A+%22https%25253A%25252F%25252Fsrr06.sharepoint.com%25252Fsites%25252FDeveloper-instance%22%2C%0D%0A++%22Name%22%3A+%22VCP_DS_78a7d72b-8aa3-4ea2-90b1-eb6a71db3103%22%2C%0D%0A++%22appsenvironment%22%3A+null%2C%0D%0A++%22clientid%22%3A+null%2C%0D%0A++%22connectionreference%22%3A+null%2C%0D%0A++%22connectortype%22%3A+null%2C%0D%0A++%22host%22%3A+null%2C%0D%0A++%22resource%22%3A+null%2C%0D%0A++%22tenant%22%3A+null%2C%0D%0A++%22userAuth%22%3A+false%2C%0D%0A++%22hasAcling%22%3A+true%2C%0D%0A++%22ConnectionReference%22%3A+%22custom_e338e0a6151c48c4bc6597e2c6fd06b1%22%0D%0A%7D</ConnectionDefinition>
+  <EntityDataProviderId>{b581d5dc-72e1-ea11-a81e-000d3af5fff1}</EntityDataProviderId>
+  <IsCustomizable>1</IsCustomizable>
+</EntityDataSource>

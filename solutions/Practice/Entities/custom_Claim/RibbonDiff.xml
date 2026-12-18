@@ -1,0 +1,65 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<RibbonDiffXml xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <CustomActions>
+    <CustomAction Id="custom.custom_claim.Button2.Button.CustomAction" Location="Mscrm.Form.custom_claim.MainTab.Save.Controls._children" Sequence="38">
+      <CommandUIDefinition>
+        <Button Alt="$LocLabels:custom.custom_claim.Button2.Button.Alt" Command="custom.custom_claim.Command0.Command" Id="custom.custom_claim.Button2.Button" Image32by32="$webresource:crb6a_escalation_icon" LabelText="$LocLabels:custom.custom_claim.Button2.Button.LabelText" Sequence="38" TemplateAlias="o1" ToolTipTitle="$LocLabels:custom.custom_claim.Button2.Button.ToolTipTitle" ToolTipDescription="$LocLabels:custom.custom_claim.Button2.Button.ToolTipDescription" />
+      </CommandUIDefinition>
+    </CustomAction>
+  </CustomActions>
+  <Templates>
+    <RibbonTemplates Id="Mscrm.Templates"></RibbonTemplates>
+  </Templates>
+  <CommandDefinitions>
+    <CommandDefinition Id="custom.custom_claim.Command0.Command">
+      <EnableRules />
+      <DisplayRules />
+      <Actions>
+        <JavaScriptFunction FunctionName="EsclateClaim" Library="$webresource:crb6a_esclate">
+          <CrmParameter Value="PrimaryControl" />
+        </JavaScriptFunction>
+      </Actions>
+    </CommandDefinition>
+    <CommandDefinition Id="custom.custom_claim.Formstaterule">
+      <EnableRules />
+      <DisplayRules>
+        <DisplayRule Id="custom.custom_claim.DisplayRule1.DisplayRule" />
+      </DisplayRules>
+      <Actions />
+    </CommandDefinition>
+  </CommandDefinitions>
+  <RuleDefinitions>
+    <TabDisplayRules />
+    <DisplayRules>
+      <DisplayRule Id="custom.custom_claim.DisplayRule0.DisplayRule">
+        <ValueRule Field="custom_priority" Value="Critical" Default="true" />
+      </DisplayRule>
+      <DisplayRule Id="custom.custom_claim.DisplayRule1.DisplayRule">
+        <FormStateRule State="BulkEdit" Default="false" />
+      </DisplayRule>
+    </DisplayRules>
+    <EnableRules />
+  </RuleDefinitions>
+  <LocLabels>
+    <LocLabel Id="custom.custom_claim.Button2.Button.Alt">
+      <Titles>
+        <Title description="Esclate Claim" languagecode="1033" />
+      </Titles>
+    </LocLabel>
+    <LocLabel Id="custom.custom_claim.Button2.Button.LabelText">
+      <Titles>
+        <Title description="Esclate Claim" languagecode="1033" />
+      </Titles>
+    </LocLabel>
+    <LocLabel Id="custom.custom_claim.Button2.Button.ToolTipDescription">
+      <Titles>
+        <Title description="Esclate this claim" languagecode="1033" />
+      </Titles>
+    </LocLabel>
+    <LocLabel Id="custom.custom_claim.Button2.Button.ToolTipTitle">
+      <Titles>
+        <Title description="Esclate this claim" languagecode="1033" />
+      </Titles>
+    </LocLabel>
+  </LocLabels>
+</RibbonDiffXml>

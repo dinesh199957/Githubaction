@@ -1,0 +1,31 @@
+<appaction uniquename="custom__SearchLostItem!6733d10db81e4f45a790a9ea1dba70ad!custom_lostorfound!2">
+  <buttonlabeltext default="Search Lost Item">
+    <label description="Search Lost Item" languagecode="1033" />
+  </buttonlabeltext>
+  <buttontooltiptitle default="Search Lost Item">
+    <label description="Search Lost Item" languagecode="1033" />
+  </buttontooltiptitle>
+  <context>1</context>
+  <contextentity>
+    <logicalname>custom_lostorfound</logicalname>
+  </contextentity>
+  <contextvalue>custom_lostorfound</contextvalue>
+  <hidden>0</hidden>
+  <iscustomizable>1</iscustomizable>
+  <isdisabled>0</isdisabled>
+  <isgrouptitlehidden>0</isgrouptitlehidden>
+  <location>2</location>
+  <name>SearchLostItem!6733d10db81e4f45a790a9ea1dba70ad</name>
+  <onclickeventjavascriptfunctionname>test</onclickeventjavascriptfunctionname>
+  <onclickeventjavascriptparameters>[]</onclickeventjavascriptparameters>
+  <onclickeventjavascriptwebresourceid>
+    <webresourceid>50d5ebb7-9b9c-4ae0-b215-b4c4fb1d90d1</webresourceid>
+  </onclickeventjavascriptwebresourceid>
+  <onclickeventtype>2</onclickeventtype>
+  <origin>0</origin>
+  <sequence>100100015.0000000000</sequence>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+  <type>0</type>
+  <visibilitytype>0</visibilitytype>
+</appaction>

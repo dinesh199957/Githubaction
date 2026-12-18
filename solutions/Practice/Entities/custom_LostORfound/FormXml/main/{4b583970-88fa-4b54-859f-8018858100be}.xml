@@ -1,0 +1,195 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<forms xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <systemform>
+    <formid>{4b583970-88fa-4b54-859f-8018858100be}</formid>
+    <IntroducedVersion>1.0</IntroducedVersion>
+    <FormPresentation>1</FormPresentation>
+    <FormActivationState>1</FormActivationState>
+    <form headerdensity="HighWithControls">
+      <tabs>
+        <tab verticallayout="true" id="{d7efeff7-3a93-4d4e-be1d-3f46eb8e6e72}" IsUserDefined="1">
+          <labels>
+            <label description="General" languagecode="1033" />
+          </labels>
+          <columns>
+            <column width="100%">
+              <sections>
+                <section showlabel="false" showbar="false" IsUserDefined="0" id="{ed33a0a6-ac7e-4a92-a33c-699b6ed987ff}">
+                  <labels>
+                    <label description="General" languagecode="1033" />
+                  </labels>
+                  <rows>
+                    <row>
+                      <cell id="{5717c558-8d3a-46a9-8655-b49432844d76}" locklevel="1">
+                        <labels>
+                          <label description="LOF-id" languagecode="1033" />
+                        </labels>
+                        <control id="custom_name" classid="{4273EDBD-AC1D-40d3-9FB2-095C621B552D}" datafieldname="custom_name" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{32612c80-fb71-431e-8afd-2a049762aba2}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="Lost_or_Found" languagecode="1033" />
+                        </labels>
+                        <control id="custom_lost_or_found" classid="{3EF39988-22BB-4F0B-BBBE-64B5A3748AEE}" datafieldname="custom_lost_or_found" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{489a17d8-8b8d-4bc8-9766-e28476c3d3c4}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="Lost_DT" languagecode="1033" />
+                        </labels>
+                        <control id="custom_lost_dt" classid="{5B773807-9FB2-42DB-97C3-7A91EFF8ADFF}" datafieldname="custom_lost_dt" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{3ee086b8-de92-411b-aa73-8a3cc2b20488}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="Found_DT" languagecode="1033" />
+                        </labels>
+                        <control id="custom_found_dt" classid="{5B773807-9FB2-42DB-97C3-7A91EFF8ADFF}" datafieldname="custom_found_dt" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{3cc05003-93bf-42e4-94db-a219d525ef79}" locklevel="1" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="Category" languagecode="1033" />
+                        </labels>
+                        <control id="custom_category" classid="{270BD3DB-D9AF-4782-9025-509E298DEC0A}" datafieldname="custom_category" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{ee293687-ea19-4b90-955b-381bf925e44a}" locklevel="1" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="Lost Item" languagecode="1033" />
+                        </labels>
+                        <control id="custom_lostitem" classid="{270BD3DB-D9AF-4782-9025-509E298DEC0A}" datafieldname="custom_lostitem" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{82be16d6-1de4-4a62-a4d8-3b16a5c9e14d}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="Colour" languagecode="1033" />
+                        </labels>
+                        <control id="custom_colour" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="custom_colour" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{e44abef9-1725-4a28-9a37-f78b9a873cbe}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="Found_item" languagecode="1033" />
+                        </labels>
+                        <control id="custom_found_item" classid="{270BD3DB-D9AF-4782-9025-509E298DEC0A}" datafieldname="custom_found_item" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{a5aa8a16-951f-48e2-a5e3-5b71a5b38ab0}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="Valueble_Item" languagecode="1033" />
+                        </labels>
+                        <control id="custom_valueble_item" classid="{67FAC785-CD58-4F9F-ABB3-4B7DDC6ED5ED}" datafieldname="custom_valueble_item" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{1a1e70f3-0757-45df-8b49-9bdae7d03479}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="Contact" languagecode="1033" />
+                        </labels>
+                        <control id="custom_contact" classid="{270BD3DB-D9AF-4782-9025-509E298DEC0A}" datafieldname="custom_contact" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{e2411e31-2de2-45d3-ba58-89080d3edb30}" visible="false">
+                        <labels>
+                          <label description="Owner" languagecode="1033" />
+                        </labels>
+                        <control id="ownerid" classid="{270BD3DB-D9AF-4782-9025-509E298DEC0A}" datafieldname="ownerid" />
+                      </cell>
+                    </row>
+                  </rows>
+                </section>
+              </sections>
+            </column>
+          </columns>
+        </tab>
+      </tabs>
+      <header id="{55c72c0d-6c88-4250-ac0a-a4eb292b1dce}" celllabelposition="Top" columns="111" labelwidth="115" celllabelalignment="Left">
+        <rows>
+          <row>
+            <cell id="{cb7ec791-229a-43c8-8421-3f31e61292d0}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1033" />
+              </labels>
+            </cell>
+            <cell id="{e15d008d-dca6-438e-908d-738507e6e2ca}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1033" />
+              </labels>
+            </cell>
+            <cell id="{4331b6ad-33b8-4c51-9127-832ecd821799}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1033" />
+              </labels>
+            </cell>
+            <cell id="{e293a460-ef28-43b9-a6e4-721c480f2bf5}" locklevel="0" colspan="1" rowspan="1">
+              <labels>
+                <label description="Status" languagecode="1033" />
+              </labels>
+              <control id="header_statecode" classid="{3EF39988-22BB-4F0B-BBBE-64B5A3748AEE}" datafieldname="statecode" disabled="false" />
+            </cell>
+            <cell id="{3102f83d-69b5-4451-aeaf-6c4e584eb88f}" locklevel="0" colspan="1" rowspan="1">
+              <labels>
+                <label description="Status Reason" languagecode="1033" />
+              </labels>
+              <control id="header_statuscode" classid="{3EF39988-22BB-4F0B-BBBE-64B5A3748AEE}" datafieldname="statuscode" disabled="false" />
+            </cell>
+          </row>
+        </rows>
+      </header>
+      <footer id="{469a260f-db0b-4d8d-b9de-76f5ad60f939}" celllabelposition="Top" columns="111" labelwidth="115" celllabelalignment="Left">
+        <rows>
+          <row>
+            <cell id="{f81d84ec-96d0-4ff0-a659-b65fc0aa8f1d}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1033" />
+              </labels>
+            </cell>
+            <cell id="{098341e1-0965-4107-80a5-ea15d77861ec}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1033" />
+              </labels>
+            </cell>
+            <cell id="{93c61a19-59bb-4e17-b817-ad86c96758dd}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1033" />
+              </labels>
+            </cell>
+          </row>
+        </rows>
+      </footer>
+      <DisplayConditions Order="0" FallbackForm="true">
+        <Everyone />
+      </DisplayConditions>
+      <formLibraries>
+        <Library name="crb6a_itemfilter" libraryUniqueId="{a5908d29-776b-4fba-84cd-f7792b45dc84}" />
+        <Library name="crb6a_searchLostItem" libraryUniqueId="{c373032c-0bdd-4023-b4a5-33c7ed0c095f}" />
+      </formLibraries>
+      <events>
+        <event name="onload" application="false" active="false">
+          <Handlers>
+            <Handler functionName="filterlostitem" libraryName="crb6a_itemfilter" handlerUniqueId="{3f54bb25-5282-4a9c-8210-ca3f31e926e4}" enabled="true" parameters="" passExecutionContext="true" />
+          </Handlers>
+        </event>
+      </events>
+    </form>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>1</CanBeDeleted>
+    <LocalizedNames>
+      <LocalizedName description="Information" languagecode="1033" />
+    </LocalizedNames>
+    <Descriptions>
+      <Description description="A form for this entity." languagecode="1033" />
+    </Descriptions>
+  </systemform>
+</forms>

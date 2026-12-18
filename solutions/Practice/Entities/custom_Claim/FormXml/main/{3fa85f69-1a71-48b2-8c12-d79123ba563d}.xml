@@ -1,0 +1,355 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<forms xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <systemform>
+    <formid>{3fa85f69-1a71-48b2-8c12-d79123ba563d}</formid>
+    <IntroducedVersion>1.0</IntroducedVersion>
+    <FormPresentation>1</FormPresentation>
+    <FormActivationState>1</FormActivationState>
+    <form headerdensity="HighWithControls">
+      <tabs>
+        <tab verticallayout="true" id="{2CC23279-74F4-49B5-8302-8AFFA9CA8940}" IsUserDefined="1">
+          <labels>
+            <label description="General" languagecode="1033" />
+          </labels>
+          <columns>
+            <column width="100%">
+              <sections>
+                <section showlabel="false" showbar="false" IsUserDefined="0" id="{83F96F59-65BC-4D53-8676-20AC05C3451C}">
+                  <labels>
+                    <label description="General" languagecode="1033" />
+                  </labels>
+                  <rows>
+                    <row>
+                      <cell id="{24346541-1219-4370-8CAD-20BDC2F2C77E}">
+                        <labels>
+                          <label description="" languagecode="1033" />
+                        </labels>
+                        <control id="custom_newcolumn" classid="{4273EDBD-AC1D-40d3-9FB2-095C621B552D}" datafieldname="custom_Newcolumn" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{747116c5-ce99-423f-8b91-75950a868e1a}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="Claim ID" languagecode="1033" />
+                        </labels>
+                        <control id="custom_newcolumn" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="custom_newcolumn" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{f9b71847-dc92-4e62-bdb7-ab81906130b4}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="Subject" languagecode="1033" />
+                        </labels>
+                        <control id="custom_subject" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="custom_subject" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{3f2b2759-aa83-4307-83b9-b932fe459021}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="Point of Contact" languagecode="1033" />
+                        </labels>
+                        <control id="custom_contact" classid="{270BD3DB-D9AF-4782-9025-509E298DEC0A}" datafieldname="custom_contact" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{f2cfc06f-704c-4dc9-8efc-632c46a72ac9}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="Priority" languagecode="1033" />
+                        </labels>
+                        <control id="custom_priority" classid="{F9A8A302-114E-466A-B582-6771B2AE0D92}" datafieldname="custom_priority" disabled="false" uniqueid="{38f4a74b-6bfe-4dd1-a122-e967d8419131}" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{70a0cb74-b607-459c-a57a-e2230402705f}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="Toggle" languagecode="1033" />
+                        </labels>
+                        <control id="custom_toggle" classid="{F9A8A302-114E-466A-B582-6771B2AE0D92}" datafieldname="custom_toggle" disabled="false" uniqueid="{aa5382de-5143-4c7b-9ad0-3e95a608f9e2}" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{a4a7a56e-9063-4376-9f93-a91ab13be434}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="Counter" languagecode="1033" />
+                        </labels>
+                        <control id="custom_counter" classid="{F9A8A302-114E-466A-B582-6771B2AE0D92}" datafieldname="custom_counter" disabled="false" uniqueid="{0ff5df7e-1599-4fd4-ba27-4d51124bf112}" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{fb17b6c6-0d63-4aee-ac8f-e8fc51e81826}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="Rate your claim" languagecode="1033" />
+                        </labels>
+                        <control id="custom_rateyourclaim" classid="{F9A8A302-114E-466A-B582-6771B2AE0D92}" datafieldname="custom_rateyourclaim" disabled="false" uniqueid="{409cb193-eb2b-414d-95c0-b7af5153b79a}" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{7c9dfcec-2c08-4b54-8dea-43d40e2284b7}" locklevel="1" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="Total Claim Items" languagecode="1033" />
+                        </labels>
+                        <control id="custom_totalclaimitems" classid="{F9A8A302-114E-466A-B582-6771B2AE0D92}" datafieldname="custom_totalclaimitems" disabled="true" uniqueid="{6b8dae85-9a7d-4981-965d-8492b488a3eb}" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{d9605d3a-16f7-418c-9799-f04ce0aec51c}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="Total Value" languagecode="1033" />
+                        </labels>
+                        <control id="custom_totalvalue" classid="{533B9E00-756B-4312-95A0-DC888637AC78}" datafieldname="custom_totalvalue" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{7820629d-49ad-472e-ab09-3a9eab1d352d}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="Description" languagecode="1033" />
+                        </labels>
+                        <control id="custom_description" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="custom_description" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{94dd56c7-7225-4966-89d6-cc20cf5dbe01}" locklevel="1" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="Desc char count" languagecode="1033" />
+                        </labels>
+                        <control id="custom_desccharcount" classid="{C6D124CA-7EDA-4A60-AEA9-7FB8D318B68F}" datafieldname="custom_desccharcount" disabled="true" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell rowspan="1" id="{c09c4838-6382-462f-992a-f262f319773d}" showlabel="false" colspan="1" auto="false">
+                        <labels>
+                          <label description="count" languagecode="1033" />
+                        </labels>
+                        <control id="WebResource_count" classid="{9FDF5F91-88B1-47F4-AD53-C11EFC01A01D}">
+                          <parameters>
+                            <Url>custom_count</Url>
+                            <PassParameters>false</PassParameters>
+                            <Security>false</Security>
+                            <Scrolling>auto</Scrolling>
+                            <Border>false</Border>
+                            <ShowOnMobileClient>false</ShowOnMobileClient>
+                            <WebResourceId>{e532c040-e289-f111-a360-6045bde845b4}</WebResourceId>
+                          </parameters>
+                        </control>
+                        <events>
+                          <event name="onload" application="false" active="false" />
+                        </events>
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{69B3688C-75A6-49E8-AE52-2D0306151A1F}">
+                        <labels>
+                          <label description="Owner" languagecode="1033" />
+                        </labels>
+                        <control id="ownerid" classid="{270BD3DB-D9AF-4782-9025-509E298DEC0A}" datafieldname="ownerid" />
+                      </cell>
+                    </row>
+                  </rows>
+                </section>
+              </sections>
+            </column>
+          </columns>
+        </tab>
+      </tabs>
+      <header id="{6a896ea6-feac-4a0f-a282-1f9405f99790}" celllabelposition="Top" columns="111" labelwidth="115" celllabelalignment="Left">
+        <rows>
+          <row>
+            <cell id="{3770555c-9366-45a4-9a6f-231b334a91b9}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1033" />
+              </labels>
+            </cell>
+            <cell id="{cd04e57a-6478-4c87-b9be-7cc6d9054d28}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1033" />
+              </labels>
+            </cell>
+            <cell id="{611b7d72-5c46-4fe4-9b46-6083f20a8244}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1033" />
+              </labels>
+            </cell>
+            <cell id="{2984d6f9-19cb-457d-8edb-f629af32613e}" locklevel="0" colspan="1" rowspan="1">
+              <labels>
+                <label description="Status Reason" languagecode="1033" />
+              </labels>
+              <control id="header_statuscode" classid="{3EF39988-22BB-4F0B-BBBE-64B5A3748AEE}" datafieldname="statuscode" disabled="false" />
+            </cell>
+          </row>
+        </rows>
+      </header>
+      <footer id="{77bf342d-d5fa-41b7-8dc8-33ffa1e87f0f}" celllabelposition="Top" columns="111" labelwidth="115" celllabelalignment="Left">
+        <rows>
+          <row>
+            <cell id="{176a6841-992c-4cc2-a6c9-0b3b1c1fe6bc}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1033" />
+              </labels>
+            </cell>
+            <cell id="{aa9e59a1-e72d-4f45-92c3-8e42db2bb48b}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1033" />
+              </labels>
+            </cell>
+            <cell id="{5d57cb0a-2bc9-4f49-b60c-c591902177b1}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1033" />
+              </labels>
+            </cell>
+          </row>
+        </rows>
+      </footer>
+      <DisplayConditions Order="0" FallbackForm="true">
+        <Everyone />
+      </DisplayConditions>
+      <formLibraries>
+        <Library name="crb6a_esclate" libraryUniqueId="{15637975-1e55-4e16-a455-0bf779b9601b}" />
+        <Library name="crb6a_countjs" libraryUniqueId="{9026073f-adee-4882-83f6-78c9bd59ee61}" />
+        <Library name="custom_countjss" libraryUniqueId="{ef2cfd41-0e6c-49bd-a6fd-ba1a7ff8b019}" />
+      </formLibraries>
+      <events>
+        <event name="onchange" application="false" active="false" attribute="custom_description">
+          <Handlers>
+            <Handler functionName="CustomFieldCounter.handleFieldOnChange" libraryName="custom_countjss" handlerUniqueId="{d87f71bc-985f-4233-9d48-1d998285b8fe}" enabled="true" parameters="" passExecutionContext="true" />
+          </Handlers>
+        </event>
+      </events>
+      <controlDescriptions>
+        <controlDescription forControl="{409cb193-eb2b-414d-95c0-b7af5153b79a}">
+          <customControl id="{C6D124CA-7EDA-4A60-AEA9-7FB8D318B68F}">
+            <parameters>
+              <datafieldname>custom_rateyourclaim</datafieldname>
+            </parameters>
+          </customControl>
+          <customControl formFactor="0" name="custom_myRating.Rating">
+            <parameters>
+              <Ratingvalue type="Whole.None">custom_rateyourclaim</Ratingvalue>
+            </parameters>
+          </customControl>
+          <customControl formFactor="2" name="custom_myRating.Rating">
+            <parameters>
+              <Ratingvalue type="Whole.None">custom_rateyourclaim</Ratingvalue>
+            </parameters>
+          </customControl>
+          <customControl formFactor="1" name="custom_myRating.Rating">
+            <parameters>
+              <Ratingvalue type="Whole.None">custom_rateyourclaim</Ratingvalue>
+            </parameters>
+          </customControl>
+        </controlDescription>
+        <controlDescription forControl="{aa5382de-5143-4c7b-9ad0-3e95a608f9e2}">
+          <customControl id="{67FAC785-CD58-4F9F-ABB3-4B7DDC6ED5ED}">
+            <parameters>
+              <datafieldname>custom_toggle</datafieldname>
+            </parameters>
+          </customControl>
+          <customControl formFactor="0" name="MscrmControls.FieldControls.ToggleControl">
+            <parameters>
+              <value type="TwoOptions">custom_toggle</value>
+            </parameters>
+          </customControl>
+          <customControl formFactor="2" name="MscrmControls.FieldControls.ToggleControl">
+            <parameters>
+              <value type="TwoOptions">custom_toggle</value>
+            </parameters>
+          </customControl>
+          <customControl formFactor="1" name="MscrmControls.FieldControls.ToggleControl">
+            <parameters>
+              <value type="TwoOptions">custom_toggle</value>
+            </parameters>
+          </customControl>
+        </controlDescription>
+        <controlDescription forControl="{38f4a74b-6bfe-4dd1-a122-e967d8419131}">
+          <customControl id="{3EF39988-22BB-4F0B-BBBE-64B5A3748AEE}">
+            <parameters>
+              <datafieldname>custom_priority</datafieldname>
+            </parameters>
+          </customControl>
+          <customControl name="MscrmControls.FieldControls.PostLoadPicklistControl" formFactor="-1">
+            <parameters>
+              <value type="OptionSet">custom_priority</value>
+              <sourceEntityField type="SingleLine.Text">custom_description</sourceEntityField>
+              <AttributeFieldSwitch isGroup="true" static="true">SourceAttributeField</AttributeFieldSwitch>
+            </parameters>
+          </customControl>
+          <customControl formFactor="2" name="custom_radioB.RadioButtonField">
+            <parameters>
+              <radioValue type="OptionSet">custom_priority</radioValue>
+            </parameters>
+          </customControl>
+          <customControl formFactor="1" name="custom_radioB.RadioButtonField">
+            <parameters>
+              <radioValue type="OptionSet">custom_priority</radioValue>
+            </parameters>
+          </customControl>
+          <customControl formFactor="0" name="custom_radioB.RadioButtonField">
+            <parameters>
+              <radioValue type="OptionSet">custom_priority</radioValue>
+            </parameters>
+          </customControl>
+          <customControl name="MscrmControls.FieldControls.PostLoadPicklistControl" formFactor="-2">
+            <parameters>
+              <value type="OptionSet">custom_priority</value>
+              <sourceEntityField type="SingleLine.Text">custom_description</sourceEntityField>
+              <AttributeFieldSwitch isGroup="true" static="true">SourceAttributeField</AttributeFieldSwitch>
+            </parameters>
+          </customControl>
+        </controlDescription>
+        <controlDescription forControl="{6b8dae85-9a7d-4981-965d-8492b488a3eb}">
+          <customControl id="{C6D124CA-7EDA-4A60-AEA9-7FB8D318B68F}" formFactor="2">
+            <parameters>
+              <datafieldname>custom_totalclaimitems</datafieldname>
+            </parameters>
+          </customControl>
+          <customControl id="{C6D124CA-7EDA-4A60-AEA9-7FB8D318B68F}" formFactor="1">
+            <parameters>
+              <datafieldname>custom_totalclaimitems</datafieldname>
+            </parameters>
+          </customControl>
+          <customControl id="{C6D124CA-7EDA-4A60-AEA9-7FB8D318B68F}" formFactor="0">
+            <parameters>
+              <datafieldname>custom_totalclaimitems</datafieldname>
+            </parameters>
+          </customControl>
+          <customControl name="MscrmControls.FieldControls.PostLoadPicklistControl" formFactor="-1">
+            <parameters>
+              <value type="OptionSet">custom_totalclaimitems</value>
+              <sourceEntityField type="SingleLine.Text">custom_description</sourceEntityField>
+              <AttributeFieldSwitch isGroup="true" static="true">SourceAttributeField</AttributeFieldSwitch>
+            </parameters>
+          </customControl>
+        </controlDescription>
+        <controlDescription forControl="{0ff5df7e-1599-4fd4-ba27-4d51124bf112}">
+          <customControl id="{C6D124CA-7EDA-4A60-AEA9-7FB8D318B68F}">
+            <parameters>
+              <datafieldname>custom_counter</datafieldname>
+            </parameters>
+          </customControl>
+          <customControl formFactor="0" name="custom_ReactcounterNS.ReactCounter">
+            <parameters>
+              <counter type="Whole.None">custom_counter</counter>
+            </parameters>
+          </customControl>
+          <customControl formFactor="2" name="custom_ReactcounterNS.ReactCounter">
+            <parameters>
+              <counter type="Whole.None">custom_counter</counter>
+            </parameters>
+          </customControl>
+          <customControl formFactor="1" name="custom_ReactcounterNS.ReactCounter">
+            <parameters>
+              <counter type="Whole.None">custom_counter</counter>
+            </parameters>
+          </customControl>
+        </controlDescription>
+      </controlDescriptions>
+    </form>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>1</CanBeDeleted>
+    <LocalizedNames>
+      <LocalizedName description="Information" languagecode="1033" />
+    </LocalizedNames>
+    <Descriptions>
+      <Description description="A form for this entity." languagecode="1033" />
+    </Descriptions>
+  </systemform>
+</forms>

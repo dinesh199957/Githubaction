@@ -1,0 +1,36 @@
+<appaction uniquename="custom__Fastrackclaim!31a7046bef954734a1f96d7d0d5a2c4b!custom_Smartcarelogistics!custom_claim!0">
+  <appmoduleid>
+    <uniquename>custom_Smartcarelogistics</uniquename>
+  </appmoduleid>
+  <buttonlabeltext default="Fastrack claim">
+    <label description="Fastrack claim" languagecode="1033" />
+  </buttonlabeltext>
+  <context>1</context>
+  <contextentity>
+    <logicalname>custom_claim</logicalname>
+  </contextentity>
+  <contextvalue>custom_claim</contextvalue>
+  <hidden>0</hidden>
+  <iscustomizable>1</iscustomizable>
+  <isdisabled>0</isdisabled>
+  <isgrouptitlehidden>0</isgrouptitlehidden>
+  <location>0</location>
+  <name>Fastrackclaim!31a7046bef954734a1f96d7d0d5a2c4b</name>
+  <onclickeventjavascriptfunctionname>EsclateClaim</onclickeventjavascriptfunctionname>
+  <onclickeventjavascriptparameters>[{"type":5}]</onclickeventjavascriptparameters>
+  <onclickeventjavascriptwebresourceid>
+    <webresourceid>f154c971-d072-f111-a35d-6045bde845b4</webresourceid>
+  </onclickeventjavascriptwebresourceid>
+  <onclickeventtype>2</onclickeventtype>
+  <origin>0</origin>
+  <sequence>100100041.5000000000</sequence>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+  <type>0</type>
+  <visibilityformulacomponentlibraryid>
+    <name>custom_smartcarelogisticsdefaultcommandlibrary_80bc0</name>
+  </visibilityformulacomponentlibraryid>
+  <visibilityformulacomponentname>bca1988da19543aa8da279989d0b4e32</visibilityformulacomponentname>
+  <visibilityformulafunctionname>Visible</visibilityformulafunctionname>
+  <visibilitytype>1</visibilitytype>
+</appaction>

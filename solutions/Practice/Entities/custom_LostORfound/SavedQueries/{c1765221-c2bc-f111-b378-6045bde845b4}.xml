@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<savedqueries xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <savedquery>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>1</CanBeDeleted>
+    <isquickfindquery>0</isquickfindquery>
+    <isprivate>0</isprivate>
+    <isdefault>0</isdefault>
+    <savedqueryid>{c1765221-c2bc-f111-b378-6045bde845b4}</savedqueryid>
+    <layoutxml>
+      <grid name="resultset" jump="custom_name" select="1" icon="1" preview="1">
+        <row name="result" id="custom_lostorfoundid">
+          <cell name="custom_name" width="200" />
+          <cell name="custom_category" width="100" />
+          <cell name="custom_lostitem" width="100" />
+          <cell name="custom_valueble_item" width="122" />
+          <cell name="custom_lost_dt" width="100" />
+          <cell name="custom_colour" width="100" />
+        </row>
+      </grid>
+    </layoutxml>
+    <querytype>0</querytype>
+    <fetchxml>
+      <fetch version="1.0" output-format="xml-platform" mapping="logical" distinct="true">
+        <entity name="custom_lostorfound">
+          <attribute name="custom_name" />
+          <attribute name="custom_lostorfoundid" />
+          <attribute name="custom_category" />
+          <attribute name="custom_lostitem" />
+          <attribute name="custom_valueble_item" />
+          <attribute name="custom_lost_dt" />
+          <filter type="and">
+            <condition attribute="custom_lost_or_found" operator="eq" value="483050000" />
+          </filter>
+          <attribute name="custom_colour" />
+        </entity>
+      </fetch>
+    </fetchxml>
+    <IntroducedVersion>1.0.0.1</IntroducedVersion>
+    <LocalizedNames>
+      <LocalizedName description="Lost_items_View" languagecode="1033" />
+    </LocalizedNames>
+  </savedquery>
+</savedqueries>

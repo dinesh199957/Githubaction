@@ -1,0 +1,43 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<AppModule>
+  <UniqueName>custom_Smartcarelogistics</UniqueName>
+  <IntroducedVersion>1.0.0.0</IntroducedVersion>
+  <WebResourceId>953b9fac-1e5e-e611-80d6-00155ded156f</WebResourceId>
+  <OptimizedFor></OptimizedFor>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+  <FormFactor>1</FormFactor>
+  <ClientType>4</ClientType>
+  <NavigationType>0</NavigationType>
+  <AppModuleComponents>
+    <AppModuleComponent type="1" schemaName="custom_claim" />
+    <AppModuleComponent type="1" schemaName="custom_claimitem" />
+    <AppModuleComponent type="1" schemaName="custom_lead" />
+    <AppModuleComponent type="1" schemaName="custom_lofcategories" />
+    <AppModuleComponent type="1" schemaName="custom_products" />
+    <AppModuleComponent type="62" schemaName="custom_Smartcarelogistics" />
+  </AppModuleComponents>
+  <AppModuleRoleMaps>
+    <Role id="{ba27c41c-7a95-f111-a0e1-6045bde845b4}" />
+    <Role id="{627090ff-40a3-4053-8790-584edc5be201}" />
+    <Role id="{119f245c-3cc8-4b62-b31c-d1a046ced15d}" />
+  </AppModuleRoleMaps>
+  <LocalizedNames>
+    <LocalizedName description="Smartcare logistics" languagecode="1033" />
+  </LocalizedNames>
+  <appelements>
+    <appelement uniquename="custom_custom_Smartcarelogistics_canvasappid_custom_smartcarelogisticsdefaultcommandlibrary_80bc0">
+      <canvasappid>
+        <name>custom_smartcarelogisticsdefaultcommandlibrary_80bc0</name>
+      </canvasappid>
+      <iscustomizable>1</iscustomizable>
+      <name>custom_custom_Smartcarelogistics_canvasappid_custom_smartcarelogisticsdefaultcommandlibrary_80bc0</name>
+    </appelement>
+  </appelements>
+  <appsettings>
+    <appsetting settingdefinitionid.uniquename="AppChannel">
+      <iscustomizable>1</iscustomizable>
+      <value>1</value>
+    </appsetting>
+  </appsettings>
+</AppModule>

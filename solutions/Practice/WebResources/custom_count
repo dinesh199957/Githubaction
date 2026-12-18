@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Character Counter</title>
+    <style>
+        body {
+            font-family: "Segoe UI", Arial, sans-serif;
+            margin: 0;
+            padding: 5px;
+            background-color: transparent;
+        }
+        .counter-box {
+            width: 100%;
+            padding: 6px;
+            font-size: 14px;
+            border: 1px solid #ced4da;
+            border-radius: 4px;
+            background-color: #f8f9fa; /* Light grey so users know it's read-only */
+            text-align: center;
+            box-sizing: border-box;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- This is the HTML input box that will display the count -->
+    <input type="text" id="charCounterInput" class="counter-box" value="Character Count: 0" readonly />
+
+    <script>
+    window.updateCountDisplay = function(length) {
+        // CHECKPOINT 4: Did the data actually land inside the HTML?
+        console.log("HTML RECEIVED DATA: Target function triggered successfully! Received length value: " + length);
+        
+        // Temporary extreme verification: Pops up on your screen
+        alert("HTML triggered! Length received: " + length);
+
+        const counterInput = document.getElementById("charCounterInput");
+        if (counterInput) {
+            counterInput.value = "Character Count: " + length;
+        } else {
+            console.error("HTML DOM ERROR: The input element 'charCounterInput' could not be found in the DOM!");
+        }
+    };
+</script>
+</body>
+</html>

@@ -1,0 +1,164 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<forms xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <systemform>
+    <formid>{c209e854-a225-4dcc-b59e-4e49f00b3ae1}</formid>
+    <IntroducedVersion>1.0</IntroducedVersion>
+    <FormPresentation>1</FormPresentation>
+    <FormActivationState>1</FormActivationState>
+    <form headerdensity="HighWithControls">
+      <tabs>
+        <tab verticallayout="true" id="{66a0121f-313d-45e0-8944-2336e70fedbe}" IsUserDefined="1">
+          <labels>
+            <label description="General" languagecode="1033" />
+          </labels>
+          <columns>
+            <column width="100%">
+              <sections>
+                <section showlabel="false" showbar="false" IsUserDefined="0" id="{b83e7578-8dc5-4741-913b-5ba27d352e9d}">
+                  <labels>
+                    <label description="General" languagecode="1033" />
+                  </labels>
+                  <rows>
+                    <row>
+                      <cell id="{40fa4ab8-4dc9-44e7-a41b-9b2ba02929e0}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="Serial No" languagecode="1033" />
+                        </labels>
+                        <control id="custom_serialno" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="custom_serialno" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{18df8042-5af3-4fd6-9bba-bb660b4b5da1}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="Claim" languagecode="1033" />
+                        </labels>
+                        <control id="custom_claim" classid="{270BD3DB-D9AF-4782-9025-509E298DEC0A}" datafieldname="custom_claim" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell locklevel="0" id="{96ab94c5-c881-4d12-a5c2-53d25c9a9b53}" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="New QV control 1787222182433" languagecode="1033" />
+                        </labels>
+                        <control id="QuickviewControl1787222182433" classid="{5C5600E0-1D6E-4205-A272-BE80DA87FD42}" datafieldname="custom_claim">
+                          <parameters>
+                            <DisplayAsCustomer360Tile>false</DisplayAsCustomer360Tile>
+                            <QuickForms>&lt;QuickFormIds&gt;&lt;QuickFormId entityname="custom_claim"&gt;0fd7bab2-c29d-4284-8915-1595249e514e&lt;/QuickFormId&gt;&lt;/QuickFormIds&gt;</QuickForms>
+                          </parameters>
+                        </control>
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{e3a6e998-37fe-4a69-ab51-a885fc2d77b7}">
+                        <labels>
+                          <label description="Equipment Name" languagecode="1033" />
+                        </labels>
+                        <control id="custom_name" classid="{4273EDBD-AC1D-40d3-9FB2-095C621B552D}" datafieldname="custom_name" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{b1f4f70b-9600-46f0-9147-c0fb41a29901}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="Estimated Loss" languagecode="1033" />
+                        </labels>
+                        <control id="custom_estimatedloss" classid="{533B9E00-756B-4312-95A0-DC888637AC78}" datafieldname="custom_estimatedloss" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{a1d4678c-d387-4b17-99fb-b8bad5532b44}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="No of items" languagecode="1033" />
+                        </labels>
+                        <control id="custom_noofitems" classid="{F9A8A302-114E-466A-B582-6771B2AE0D92}" datafieldname="custom_noofitems" disabled="false" uniqueid="{824bae12-2b5e-42e9-b90f-94210f77822d}" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{9a03599b-1c81-4807-9bec-01b05263c8c9}">
+                        <labels>
+                          <label description="Owner" languagecode="1033" />
+                        </labels>
+                        <control id="ownerid" classid="{270BD3DB-D9AF-4782-9025-509E298DEC0A}" datafieldname="ownerid" />
+                      </cell>
+                    </row>
+                  </rows>
+                </section>
+              </sections>
+            </column>
+          </columns>
+        </tab>
+      </tabs>
+      <header id="{f1d621d4-240f-4cdb-a755-349e98393796}" celllabelposition="Top" columns="111" labelwidth="115" celllabelalignment="Left">
+        <rows>
+          <row>
+            <cell id="{c4d0ad42-e400-4bd3-abd8-fc104004ade8}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1033" />
+              </labels>
+            </cell>
+            <cell id="{a0ff5ba8-cd80-4645-a039-f04c47ae8337}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1033" />
+              </labels>
+            </cell>
+            <cell id="{2397bae6-e967-4bee-a4fc-b9c2d56ddf12}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1033" />
+              </labels>
+            </cell>
+          </row>
+        </rows>
+      </header>
+      <footer id="{c93f48d9-067f-4734-aafa-737fc1d821f8}" celllabelposition="Top" columns="111" labelwidth="115" celllabelalignment="Left">
+        <rows>
+          <row>
+            <cell id="{2d376b0d-6102-45fb-94e4-df92c66f999b}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1033" />
+              </labels>
+            </cell>
+            <cell id="{96131b5b-b4a3-4568-a569-acc8fbe252b1}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1033" />
+              </labels>
+            </cell>
+            <cell id="{33d77fa3-43d5-46e9-90ae-5b8b2f59c2eb}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1033" />
+              </labels>
+            </cell>
+          </row>
+        </rows>
+      </footer>
+      <DisplayConditions Order="0" FallbackForm="true">
+        <Everyone />
+      </DisplayConditions>
+      <controlDescriptions>
+        <controlDescription forControl="{824bae12-2b5e-42e9-b90f-94210f77822d}">
+          <customControl id="{C6D124CA-7EDA-4A60-AEA9-7FB8D318B68F}" formFactor="0">
+            <parameters>
+              <datafieldname>custom_noofitems</datafieldname>
+            </parameters>
+          </customControl>
+          <customControl id="{C6D124CA-7EDA-4A60-AEA9-7FB8D318B68F}" formFactor="1">
+            <parameters>
+              <datafieldname>custom_noofitems</datafieldname>
+            </parameters>
+          </customControl>
+          <customControl formFactor="2" name="custom_dnlb.dnlbslider">
+            <parameters>
+              <dnlbslider type="Whole.None">custom_noofitems</dnlbslider>
+            </parameters>
+          </customControl>
+        </controlDescription>
+      </controlDescriptions>
+    </form>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>1</CanBeDeleted>
+    <LocalizedNames>
+      <LocalizedName description="Information" languagecode="1033" />
+    </LocalizedNames>
+    <Descriptions>
+      <Description description="A form for this entity." languagecode="1033" />
+    </Descriptions>
+  </systemform>
+</forms>

@@ -1,0 +1,11 @@
+<dvtablesearch dvtablesearchid="549d60a9-c96f-f111-a35c-70a8a5a7b564">
+  <appmoduleuniquename>custom_Smartcarelogistics</appmoduleuniquename>
+  <iscustomizable>1</iscustomizable>
+  <m365appmoduleid>
+    <uniquename>custom_Smartcarelogistics</uniquename>
+  </m365appmoduleid>
+  <name>M365_Primary_model_custom_Smartcarelogistics</name>
+  <searchtype>0</searchtype>
+  <statecode>1</statecode>
+  <statuscode>2</statuscode>
+</dvtablesearch>

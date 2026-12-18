@@ -1,0 +1,47 @@
+function searchlostitem(primaryControl, selectedlostid) {
+    console.log("initiated");
+
+    if (!selectedlostid || selectedlostid.length === 0) {
+        Xrm.Navigation.openAlertDialog({ text: "Please select the lost item to search" });
+        return;
+    }
+    console.log("typeof:", typeof selectedlostid);
+   
+     var guid = selectedlostid[0].replace(/[{}]/g, "");
+console.log(guid);
+    var endpointurl = "https://4dfdefc07c95ed93904a850c30a58b.d1.environment.api.powerplatform.com:443/powerautomate/automations/direct/cu/18/workflows/59a67843459e4f5a980fd3ecff3f2218/triggers/manual/paths/invoke?api-version=1&sp=%2Ftriggers%2Fmanual%2Frun&sv=1.0&sig=F_TY11RM7tzF5sf7mYT1zGjReQYLybxNdlUVfsb8kTE";
+
+    var payload = {
+        lostguid: guid,
+        entity: "lostorfound"
+    };
+
+    console.log("after payload");
+
+    fetch(endpointurl, {
+        method: "POST",
+        headers: {
+            "Content-Type": "application/json"
+        },
+        body: JSON.stringify(payload)
+    })
+    .then(function (response) {
+        if (!response.ok) {
+            throw new Error("Request failed with status " + response.status);
+Xrm.Navigation.openAlertDialog({ text: "first promise." });
+
+        }
+        return response.text().catch(function () { return null; });
+    })
+    .then(function (data) {
+        console.log("Flow response:", data);
+   // var result = parseFlowResponse(raw);
+//var ids = result.items.map(function (item) { return item["lof-id"]; });
+
+        Xrm.Navigation.openAlertDialog({ text: "searched successfully" });
+    })
+    .catch(function (error) {
+        console.error(error);
+        Xrm.Navigation.openAlertDialog({ text: "Error: " + error.message });
+    });
+}

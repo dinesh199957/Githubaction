@@ -1,0 +1,231 @@
+{
+  "properties": {
+    "connectionReferences": {
+      "shared_commondataserviceforapps": {
+        "runtimeSource": "embedded",
+        "connection": {
+          "connectionReferenceLogicalName": "custom_sharedcommondataserviceforapps_f052b"
+        },
+        "api": {
+          "name": "shared_commondataserviceforapps"
+        }
+      }
+    },
+    "definition": {
+      "$schema": "https://schema.management.azure.com/providers/Microsoft.Logic/schemas/2016-06-01/workflowdefinition.json#",
+      "contentVersion": "1.0.0.0",
+      "parameters": {
+        "$connections": {
+          "defaultValue": {},
+          "type": "Object"
+        },
+        "$authentication": {
+          "defaultValue": {},
+          "type": "SecureObject"
+        }
+      },
+      "triggers": {
+        "manual": {
+          "metadata": {
+            "operationMetadataId": "f21197e0-0ce3-4878-849a-3009b8fa278b"
+          },
+          "type": "Request",
+          "kind": "Http",
+          "inputs": {
+            "schema": {
+              "Lostguid": "",
+              "entity": ""
+            },
+            "method": "POST",
+            "triggerAuthenticationType": "All"
+          }
+        }
+      },
+      "actions": {
+        "Parse_JSON": {
+          "runAfter": {},
+          "metadata": {
+            "operationMetadataId": "4f1df6c8-bfb9-461d-a486-6066f54cce84"
+          },
+          "type": "ParseJson",
+          "inputs": {
+            "content": "@triggerBody()",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "lostguid": {
+                  "type": "string"
+                },
+                "entity": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        },
+        "List_rows": {
+          "runAfter": {
+            "Get_a_row_by_ID": [
+              "Succeeded"
+            ]
+          },
+          "metadata": {
+            "operationMetadataId": "99a7cde1-5503-4348-8059-8db572acab60"
+          },
+          "type": "OpenApiConnection",
+          "inputs": {
+            "host": {
+              "connectionName": "shared_commondataserviceforapps",
+              "operationId": "ListRecords",
+              "apiId": "/providers/Microsoft.PowerApps/apis/shared_commondataserviceforapps"
+            },
+            "parameters": {
+              "entityName": "custom_lostorfounds",
+              "fetchXml": "<fetch top=\"50\">\n  <entity name=\"custom_lostorfound\">\n    <attribute name=\"custom_name\" alias=\"LOF\" />\n    <attribute name=\"custom_category\" />\n<attribute name=\"custom_colour\" />\n    <attribute name=\"custom_lostitem\" />\n<attribute name=\"custom_lost_or_found\" />\n    <filter>\n<condition attribute=\"custom_lost_or_found\" operator=\"eq\" value=\"483050001\" />\n      <condition attribute=\"custom_category\" operator=\"eq\" value=\"@{outputs('Get_a_row_by_ID')?['body/_custom_category_value']}\" />\n      <condition attribute=\"custom_found_item\" operator=\"eq\" value=\"@{outputs('Get_a_row_by_ID')?['body/_custom_lostitem_value']}\" />\n    </filter>\n  </entity>\n</fetch>"
+            },
+            "authentication": "@parameters('$authentication')"
+          }
+        },
+        "Get_a_row_by_ID": {
+          "runAfter": {
+            "Parse_JSON": [
+              "Succeeded"
+            ]
+          },
+          "metadata": {
+            "operationMetadataId": "1a80216f-8e7f-4877-a6ce-02c3fb556e82"
+          },
+          "type": "OpenApiConnection",
+          "inputs": {
+            "host": {
+              "connectionName": "shared_commondataserviceforapps",
+              "operationId": "GetItem",
+              "apiId": "/providers/Microsoft.PowerApps/apis/shared_commondataserviceforapps"
+            },
+            "parameters": {
+              "entityName": "custom_lostorfounds",
+              "recordId": "@body('Parse_JSON')?['lostguid']"
+            },
+            "authentication": "@parameters('$authentication')"
+          }
+        },
+        "Response": {
+          "runAfter": {
+            "Set_variable_2": [
+              "Succeeded"
+            ]
+          },
+          "metadata": {
+            "operationMetadataId": "7e1793e9-63ea-41f5-b6a1-329074e478c0"
+          },
+          "type": "Response",
+          "kind": "Http",
+          "inputs": {
+            "statusCode": 200,
+            "body": "@variables('array Items')"
+          }
+        },
+        "Initialize_variable": {
+          "runAfter": {
+            "List_rows": [
+              "Succeeded"
+            ]
+          },
+          "metadata": {
+            "operationMetadataId": "4dbbf65d-bee8-410a-ae5c-72528e9eca7d"
+          },
+          "type": "InitializeVariable",
+          "inputs": {
+            "variables": [
+              {
+                "name": "array Items",
+                "type": "array"
+              }
+            ]
+          }
+        },
+        "Apply_to_each": {
+          "foreach": "@outputs('List_rows')?['body/value']",
+          "actions": {
+            "Set_variable": {
+              "runAfter": {},
+              "metadata": {
+                "operationMetadataId": "6eec19a5-202e-4ecf-acc6-372df115cf59"
+              },
+              "type": "SetVariable",
+              "inputs": {
+                "name": "count",
+                "value": "@add(1,0)"
+              }
+            },
+            "Append_to_array_variable_2": {
+              "runAfter": {
+                "Set_variable": [
+                  "Succeeded"
+                ]
+              },
+              "metadata": {
+                "operationMetadataId": "2df1cf72-9259-4ec4-832a-426e27db627e"
+              },
+              "type": "AppendToArrayVariable",
+              "inputs": {
+                "name": "array Items",
+                "value": {
+                  "lof-id": "@{items('Apply_to_each')?['LOF']}",
+                  "colour": "@{items('Apply_to_each')?['custom_colour']}"
+                }
+              }
+            }
+          },
+          "runAfter": {
+            "Initialize_variable_2": [
+              "Succeeded"
+            ]
+          },
+          "metadata": {
+            "operationMetadataId": "1afdef2a-a7e9-4937-82fd-6105ded7ea4a"
+          },
+          "type": "Foreach"
+        },
+        "Initialize_variable_2": {
+          "runAfter": {
+            "Initialize_variable": [
+              "Succeeded"
+            ]
+          },
+          "metadata": {
+            "operationMetadataId": "063ed48a-5e74-41c3-b7ae-3edb65f6c148"
+          },
+          "type": "InitializeVariable",
+          "inputs": {
+            "variables": [
+              {
+                "name": "count",
+                "type": "integer",
+                "value": 0
+              }
+            ]
+          }
+        },
+        "Set_variable_2": {
+          "runAfter": {
+            "Apply_to_each": [
+              "Succeeded"
+            ]
+          },
+          "metadata": {
+            "operationMetadataId": "0946c40c-df1a-431f-b6b7-9020d1c0c362"
+          },
+          "type": "SetVariable",
+          "inputs": {
+            "name": "count",
+            "value": "@length(variables('array Items'))"
+          }
+        }
+      },
+      "outputs": {}
+    },
+    "templateName": ""
+  },
+  "schemaVersion": "1.0.0.0"
+}

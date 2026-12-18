@@ -1,0 +1,192 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<forms xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <systemform>
+    <formid>{e13d4c83-6286-f111-a35d-6045bde845b4}</formid>
+    <IntroducedVersion>1.0.0.0</IntroducedVersion>
+    <FormPresentation>1</FormPresentation>
+    <FormActivationState>1</FormActivationState>
+    <form headerdensity="HighWithControls">
+      <tabs>
+        <tab verticallayout="true" id="{2CC23279-74F4-49B5-8302-8AFFA9CA8940}" IsUserDefined="1" labelid="{5a670835-6c26-40be-a532-0d3cbe039618}">
+          <labels>
+            <label description="General" languagecode="1033" />
+          </labels>
+          <columns>
+            <column width="100%">
+              <sections>
+                <section showlabel="false" showbar="false" IsUserDefined="0" id="{83F96F59-65BC-4D53-8676-20AC05C3451C}" labelid="{61918400-3b5a-4ada-b1eb-b4cdb858e4ea}">
+                  <labels>
+                    <label description="General" languagecode="1033" />
+                  </labels>
+                  <rows>
+                    <row>
+                      <cell id="{24346541-1219-4370-8CAD-20BDC2F2C77E}" labelid="{cd9988f9-0af2-4027-907c-9805975cecad}">
+                        <labels>
+                          <label description="" languagecode="1033" />
+                        </labels>
+                        <control id="custom_newcolumn" classid="{4273EDBD-AC1D-40d3-9FB2-095C621B552D}" datafieldname="custom_Newcolumn" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{f9b71847-dc92-4e62-bdb7-ab81906130b4}" locklevel="0" colspan="1" rowspan="1" labelid="{0e9200d5-b15b-4cdb-b66b-0c39e5cf10b2}">
+                        <labels>
+                          <label description="Subject" languagecode="1033" />
+                        </labels>
+                        <control id="custom_subject" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="custom_subject" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{f2cfc06f-704c-4dc9-8efc-632c46a72ac9}" locklevel="0" colspan="1" rowspan="1" labelid="{5bf7a8ab-998d-406d-871b-b73e420f139a}">
+                        <labels>
+                          <label description="Priority" languagecode="1033" />
+                        </labels>
+                        <control id="custom_priority" classid="{3EF39988-22BB-4F0B-BBBE-64B5A3748AEE}" datafieldname="custom_priority" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{d9605d3a-16f7-418c-9799-f04ce0aec51c}" locklevel="0" colspan="1" rowspan="1" labelid="{51d35582-2496-4a23-aff4-4006e72af232}">
+                        <labels>
+                          <label description="Total Value" languagecode="1033" />
+                        </labels>
+                        <control id="custom_totalvalue" classid="{533B9E00-756B-4312-95A0-DC888637AC78}" datafieldname="custom_totalvalue" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{2f587d95-6104-408a-89ca-43dbf77ffa0c}" locklevel="0" colspan="1" rowspan="1" labelid="{29b6f564-ab1e-418b-b2a7-bff773689c97}">
+                        <labels>
+                          <label description="Multiple claims" languagecode="1033" />
+                        </labels>
+                        <control id="custom_multipleclaims" classid="{67FAC785-CD58-4F9F-ABB3-4B7DDC6ED5ED}" datafieldname="custom_multipleclaims" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{69B3688C-75A6-49E8-AE52-2D0306151A1F}" labelid="{ddf78eff-85e5-4117-9c5d-c0f2e2860f37}">
+                        <labels>
+                          <label description="Owner" languagecode="1033" />
+                        </labels>
+                        <control id="ownerid" classid="{270BD3DB-D9AF-4782-9025-509E298DEC0A}" datafieldname="ownerid" />
+                      </cell>
+                    </row>
+                  </rows>
+                </section>
+              </sections>
+            </column>
+          </columns>
+        </tab>
+        <tab name="tab_2" id="ab006793-fb6c-44f6-8fcd-539bee3ebe16" IsUserDefined="0" locklevel="0" showlabel="true">
+          <labels>
+            <label description="New Tab" languagecode="1033" />
+          </labels>
+          <columns>
+            <column width="100%">
+              <sections>
+                <section name="tab_2_section_1" id="7ba651f8-242f-41d1-a924-005c4ab9cb7f" IsUserDefined="0" locklevel="0" showlabel="true" showbar="false" layout="varwidth" celllabelalignment="Left" celllabelposition="Left" columns="1" labelwidth="115">
+                  <labels>
+                    <label description="claims" languagecode="1033" />
+                  </labels>
+                  <rows>
+                    <row />
+                    <row>
+                      <cell id="{a1284442-3d1a-448b-b2e3-1c3634fd058f}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="No of Claims" languagecode="1033" />
+                        </labels>
+                        <control id="custom_noofclaims" classid="{C6D124CA-7EDA-4A60-AEA9-7FB8D318B68F}" datafieldname="custom_noofclaims" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell locklevel="0" id="{21005864-985e-4a54-aa63-d2c1d8a6b89a}" rowspan="4" colspan="1" auto="false">
+                        <labels>
+                          <label description="New SG control 1784790664244" languagecode="1033" />
+                        </labels>
+                        <control indicationOfSubgrid="true" id="Subgrid_new_1" classid="{E7A81278-8635-4D9E-8D4D-59480B391C5B}">
+                          <parameters>
+                            <RecordsPerPage>4</RecordsPerPage>
+                            <AutoExpand>Fixed</AutoExpand>
+                            <EnableQuickFind>false</EnableQuickFind>
+                            <EnableViewPicker>true</EnableViewPicker>
+                            <EnableChartPicker>true</EnableChartPicker>
+                            <ChartGridMode>All</ChartGridMode>
+                            <RelationshipName>custom_Claim_custom_Claim_custom_ClaimItem</RelationshipName>
+                            <TargetEntityType>custom_claimitem</TargetEntityType>
+                            <ViewId>{F0076E88-A1E7-4FBA-B825-97B9C455AFC7}</ViewId>
+                          </parameters>
+                        </control>
+                      </cell>
+                    </row>
+                    <row />
+                    <row />
+                    <row />
+                  </rows>
+                </section>
+              </sections>
+            </column>
+          </columns>
+        </tab>
+      </tabs>
+      <header id="{6a896ea6-feac-4a0f-a282-1f9405f99790}" celllabelposition="Top" columns="111" labelwidth="115" celllabelalignment="Left">
+        <rows>
+          <row>
+            <cell id="{3770555c-9366-45a4-9a6f-231b334a91b9}" showlabel="false" labelid="{cff08bf6-eefb-4f05-90d3-0b57fd58b37d}">
+              <labels>
+                <label description="" languagecode="1033" />
+              </labels>
+            </cell>
+            <cell id="{cd04e57a-6478-4c87-b9be-7cc6d9054d28}" showlabel="false" labelid="{dcb35477-0fbd-48ab-b564-be3dae05ee9e}">
+              <labels>
+                <label description="" languagecode="1033" />
+              </labels>
+            </cell>
+            <cell id="{611b7d72-5c46-4fe4-9b46-6083f20a8244}" showlabel="false" labelid="{ce889dfb-a2f6-48e6-8410-7e92e70b58fc}">
+              <labels>
+                <label description="" languagecode="1033" />
+              </labels>
+            </cell>
+            <cell id="{2984d6f9-19cb-457d-8edb-f629af32613e}" locklevel="0" colspan="1" rowspan="1" labelid="{7a36a980-bdf4-484a-a4a7-4bfbd895a259}">
+              <labels>
+                <label description="Status Reason" languagecode="1033" />
+              </labels>
+              <control id="header_statuscode" classid="{3EF39988-22BB-4F0B-BBBE-64B5A3748AEE}" datafieldname="statuscode" disabled="false" />
+            </cell>
+          </row>
+        </rows>
+      </header>
+      <footer id="{77bf342d-d5fa-41b7-8dc8-33ffa1e87f0f}" celllabelposition="Top" columns="111" labelwidth="115" celllabelalignment="Left">
+        <rows>
+          <row>
+            <cell id="{176a6841-992c-4cc2-a6c9-0b3b1c1fe6bc}" showlabel="false" labelid="{76baa26a-203d-4fbe-85a5-9c3f0f02a857}">
+              <labels>
+                <label description="" languagecode="1033" />
+              </labels>
+            </cell>
+            <cell id="{aa9e59a1-e72d-4f45-92c3-8e42db2bb48b}" showlabel="false" labelid="{5b404f8b-d85e-44d8-9643-58208a9008da}">
+              <labels>
+                <label description="" languagecode="1033" />
+              </labels>
+            </cell>
+            <cell id="{5d57cb0a-2bc9-4f49-b60c-c591902177b1}" showlabel="false" labelid="{d2c8db8b-9c63-43b6-b0b5-05094e4174c5}">
+              <labels>
+                <label description="" languagecode="1033" />
+              </labels>
+            </cell>
+          </row>
+        </rows>
+      </footer>
+      <DisplayConditions Order="1" FallbackForm="true">
+        <Role Id="{627090ff-40a3-4053-8790-584edc5be201}" />
+        <Role Id="{119f245c-3cc8-4b62-b31c-d1a046ced15d}" />
+      </DisplayConditions>
+      <formLibraries>
+        <Library name="crb6a_esclate" libraryUniqueId="{15637975-1e55-4e16-a455-0bf779b9601b}" />
+      </formLibraries>
+    </form>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>1</CanBeDeleted>
+    <LocalizedNames>
+      <LocalizedName description="Portal-form" languagecode="1033" />
+    </LocalizedNames>
+    <Descriptions>
+      <Description description="A form for this entity." languagecode="1033" />
+    </Descriptions>
+  </systemform>
+</forms>

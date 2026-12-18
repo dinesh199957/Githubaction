@@ -1,0 +1,39 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<savedqueries xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <savedquery>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>0</CanBeDeleted>
+    <isquickfindquery>0</isquickfindquery>
+    <isprivate>0</isprivate>
+    <isdefault>1</isdefault>
+    <savedqueryid>{ef204a0c-b1f7-4e94-9485-3ebbdef9e00e}</savedqueryid>
+    <layoutxml>
+      <grid name="custom_claimitems" jump="custom_name" select="1" icon="1" preview="1">
+        <row name="custom_claimitem" id="custom_claimitemid">
+          <cell name="custom_name" width="300" />
+          <cell name="createdon" width="125" />
+          <cell name="custom_estimatedloss" width="126" />
+        </row>
+      </grid>
+    </layoutxml>
+    <querytype>2</querytype>
+    <fetchxml>
+      <fetch version="1.0" mapping="logical">
+        <entity name="custom_claimitem">
+          <attribute name="custom_claimitemid" />
+          <attribute name="custom_name" />
+          <attribute name="createdon" />
+          <order attribute="custom_name" descending="false" />
+          <filter type="and">
+            <condition attribute="statecode" operator="eq" value="0" />
+          </filter>
+          <attribute name="custom_estimatedloss" />
+        </entity>
+      </fetch>
+    </fetchxml>
+    <IntroducedVersion>1.0</IntroducedVersion>
+    <LocalizedNames>
+      <LocalizedName description="Claim Item Associated View" languagecode="1033" />
+    </LocalizedNames>
+  </savedquery>
+</savedqueries>

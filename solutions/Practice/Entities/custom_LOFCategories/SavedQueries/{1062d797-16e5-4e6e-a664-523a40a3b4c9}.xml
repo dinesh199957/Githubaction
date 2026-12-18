@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<savedqueries xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <savedquery>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>0</CanBeDeleted>
+    <isquickfindquery>0</isquickfindquery>
+    <isprivate>0</isprivate>
+    <isdefault>1</isdefault>
+    <savedqueryid>{1062d797-16e5-4e6e-a664-523a40a3b4c9}</savedqueryid>
+    <layoutxml>
+      <grid name="resultset" jump="custom_name" select="1" icon="1" preview="1">
+        <row name="result" id="custom_lofcategoriesid">
+          <cell name="custom_name" width="300" />
+          <cell name="createdon" width="125" />
+        </row>
+      </grid>
+    </layoutxml>
+    <querytype>1</querytype>
+    <fetchxml>
+      <fetch version="1.0" mapping="logical">
+        <entity name="custom_lofcategories">
+          <attribute name="custom_lofcategoriesid" />
+          <attribute name="custom_name" />
+          <attribute name="createdon" />
+          <order attribute="custom_name" descending="false" />
+        </entity>
+      </fetch>
+    </fetchxml>
+    <IntroducedVersion>1.0</IntroducedVersion>
+    <LocalizedNames>
+      <LocalizedName description="LOF Categories Advanced Find View" languagecode="1033" />
+    </LocalizedNames>
+  </savedquery>
+</savedqueries>

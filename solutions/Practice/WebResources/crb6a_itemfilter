@@ -1,0 +1,36 @@
+function filterlostitem(executionContext) 
+{
+    var formContext = executionContext.getFormContext();
+    var itemlookup = formContext.getControl("custom_lostitem");
+console.log("before if");
+
+    // 1. Verify the lookup control actually exists on the current form
+    if (itemlookup) {
+        
+        itemlookup.addPreSearch(function () {
+            
+            var categoryField = formContext.getAttribute("custom_category");
+            
+            // 2. Safely check if the field exists and contains a selected record
+            if (categoryField && categoryField.getValue() && categoryField.getValue()[0]) {
+                
+                // Fetch the ID INSIDE the pre-search function for dynamic updates
+                var categoryid = categoryField.getValue()[0].id;
+                var catguid = categoryid.replace(/[{}]/g, "");
+console.log(catguid);
+
+               var fetchxmlfilter =
+    "<filter type='and'>" +
+        "<condition attribute='custom_item_category' operator='eq' value='" + catguid + "' />" +
+    "</filter>";
+
+
+console.log("after xml");
+
+                // 3. CRITICAL: Pass the logical name of the LOST ITEM entity as the 2nd parameter
+                // Replace "custom_lostitem" below with the actual logical name of the target entity if it differs.
+                itemlookup.addCustomFilter(fetchxmlfilter, "custom_items");
+            }
+        });
+    }
+}

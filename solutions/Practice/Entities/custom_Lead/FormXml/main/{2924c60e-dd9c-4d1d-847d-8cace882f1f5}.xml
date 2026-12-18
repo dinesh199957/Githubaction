@@ -1,0 +1,154 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<forms xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <systemform>
+    <formid>{2924c60e-dd9c-4d1d-847d-8cace882f1f5}</formid>
+    <IntroducedVersion>1.0</IntroducedVersion>
+    <FormPresentation>1</FormPresentation>
+    <FormActivationState>1</FormActivationState>
+    <form headerdensity="HighWithControls">
+      <tabs>
+        <tab verticallayout="true" id="{6808b909-6f3e-429c-9908-fbf5b07fc803}" IsUserDefined="1">
+          <labels>
+            <label description="General" languagecode="1033" />
+          </labels>
+          <columns>
+            <column width="100%">
+              <sections>
+                <section showlabel="false" showbar="false" IsUserDefined="0" id="{34c8c4ef-6cb8-4f9a-a35b-2525e8019fa8}">
+                  <labels>
+                    <label description="General" languagecode="1033" />
+                  </labels>
+                  <rows>
+                    <row>
+                      <cell id="{f19b4060-77b9-410e-ba84-422392009444}" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="First Name" languagecode="1033" />
+                        </labels>
+                        <control id="custom_name" classid="{4273EDBD-AC1D-40d3-9FB2-095C621B552D}" datafieldname="custom_name" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{a06eea8b-f38b-448e-90ec-44bcb467b377}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="Last Name" languagecode="1033" />
+                        </labels>
+                        <control id="custom_lastname" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="custom_lastname" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{3a34d6b7-708e-4119-ade2-0499b12715be}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="Mail id" languagecode="1033" />
+                        </labels>
+                        <control id="custom_mailid" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="custom_mailid" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{24cf7df3-14c9-4b06-9285-cdd9569ff754}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="Linked Acc or Contact" languagecode="1033" />
+                        </labels>
+                        <control id="custom_linkedaccorcontact" classid="{270BD3DB-D9AF-4782-9025-509E298DEC0A}" datafieldname="custom_linkedaccorcontact" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{8b95c04f-0724-4fa3-8a97-b3845578ad87}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="Product" languagecode="1033" />
+                        </labels>
+                        <control id="custom_product" classid="{270BD3DB-D9AF-4782-9025-509E298DEC0A}" datafieldname="custom_product" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{463ba120-048a-48de-a2ed-bdad09e1ee4c}" locklevel="1" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="Lead Score" languagecode="1033" />
+                        </labels>
+                        <control id="custom_leadscore" classid="{AA987274-CE4E-4271-A803-66164311A958}" datafieldname="custom_leadscore" disabled="true" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{f3679b78-a79e-4f8c-9433-704e0e81f03b}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="Created On" languagecode="1033" />
+                        </labels>
+                        <control id="createdon" classid="{5B773807-9FB2-42DB-97C3-7A91EFF8ADFF}" datafieldname="createdon" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{e4c42700-6519-4802-91f2-8e746d3ffa41}">
+                        <labels>
+                          <label description="Owner" languagecode="1033" />
+                        </labels>
+                        <control id="ownerid" classid="{270BD3DB-D9AF-4782-9025-509E298DEC0A}" datafieldname="ownerid" />
+                      </cell>
+                    </row>
+                  </rows>
+                </section>
+              </sections>
+            </column>
+          </columns>
+        </tab>
+      </tabs>
+      <header id="{7c4225b0-b77b-405a-bafa-3b1119a3d03a}" celllabelposition="Top" columns="111" labelwidth="115" celllabelalignment="Left">
+        <rows>
+          <row>
+            <cell id="{e51e05f0-3013-49ee-a40b-46ce3d6edd74}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1033" />
+              </labels>
+            </cell>
+            <cell id="{1b0536c7-c846-46b3-92a9-ebb45745aad0}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1033" />
+              </labels>
+            </cell>
+            <cell id="{fe60426d-f1da-4495-aec0-e82b4df19379}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1033" />
+              </labels>
+            </cell>
+            <cell id="{96f81c49-44c3-4351-8d6d-32ac4580be42}" locklevel="0" colspan="1" rowspan="1">
+              <labels>
+                <label description="Stage" languagecode="1033" />
+              </labels>
+              <control id="header_custom_stage" classid="{3EF39988-22BB-4F0B-BBBE-64B5A3748AEE}" datafieldname="custom_stage" disabled="false" />
+            </cell>
+          </row>
+        </rows>
+      </header>
+      <footer id="{0f2722f8-9fd7-4a58-bb7f-66b8c3873ef0}" celllabelposition="Top" columns="111" labelwidth="115" celllabelalignment="Left">
+        <rows>
+          <row>
+            <cell id="{a273df06-c383-4d9d-9b62-cbf1a629f450}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1033" />
+              </labels>
+            </cell>
+            <cell id="{93b93ff1-5120-40bf-b143-1148e0ace911}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1033" />
+              </labels>
+            </cell>
+            <cell id="{bba3c05e-1389-430f-a47d-f2d25821b901}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1033" />
+              </labels>
+            </cell>
+          </row>
+        </rows>
+      </footer>
+      <DisplayConditions Order="0" FallbackForm="true">
+        <Everyone />
+      </DisplayConditions>
+    </form>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>1</CanBeDeleted>
+    <LocalizedNames>
+      <LocalizedName description="Information" languagecode="1033" />
+    </LocalizedNames>
+    <Descriptions>
+      <Description description="A form for this entity." languagecode="1033" />
+    </Descriptions>
+  </systemform>
+</forms>

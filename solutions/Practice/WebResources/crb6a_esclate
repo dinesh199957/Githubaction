@@ -1,0 +1,39 @@
+function EsclateClaim(primaryControl) {
+    var formContext = primaryControl;
+
+    // Safety check: Prevents code execution if Ribbon Workbench setup is wrong
+    if (!formContext) {
+        alert("Configuration Error: PrimaryControl parameter was not passed in Ribbon Workbench.");
+        return;
+    }
+
+    var confirmStrings = {
+        text: "Are you sure you want to mark this claim as Critical and save the form?",
+        title: "Confirm Priority Change",
+        confirmButtonLabel: "OK",
+        cancelButtonLabel: "Cancel"
+    };
+
+    var confirmOptions = { 
+        height: 200, 
+        width: 450 
+    };
+
+    Xrm.Navigation.openConfirmDialog(confirmStrings, confirmOptions).then(
+        function (success) {
+            if (success.confirmed) {
+                var priorityAttribute = formContext.getControl("header_statuscode").getAttribute(); 
+                
+                if (priorityAttribute) {
+                    priorityAttribute.setValue(483050001); // Replace 1 with your specific Option Set value
+                    formContext.data.entity.save();
+                } else {
+                    alert("Error: 'prioritycode' field could not be found on this form.");
+                }
+            }
+        },
+        function (error) {
+            console.error("Dialog error: " + error.message);
+        }
+    ); // <-- This bracket and parenthesis were missing in your code
+}
