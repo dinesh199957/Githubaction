@@ -1,0 +1,53 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<RibbonDiffXml xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <CustomActions>
+    <CustomAction Id="custom.custom_lostorfound.Button2.Button.CustomAction" Location="Mscrm.SubGrid.custom_lostorfound.MainTab.Management.Controls._children" Sequence="18">
+      <CommandUIDefinition>
+        <Button Command="custom.custom_lostorfound.Command0.Command" Id="custom.custom_lostorfound.Button2.Button" LabelText="$LocLabels:custom.custom_lostorfound.Button2.Button.LabelText" Sequence="18" TemplateAlias="o1" ToolTipTitle="$LocLabels:custom.custom_lostorfound.Button2.Button.ToolTipTitle" ToolTipDescription="$LocLabels:custom.custom_lostorfound.Button2.Button.ToolTipDescription" />
+      </CommandUIDefinition>
+    </CustomAction>
+  </CustomActions>
+  <Templates>
+    <RibbonTemplates Id="Mscrm.Templates"></RibbonTemplates>
+  </Templates>
+  <CommandDefinitions>
+    <CommandDefinition Id="custom.custom_lostorfound.Command0.Command">
+      <EnableRules>
+        <EnableRule Id="custom.custom_lostorfound.EnableRule0.EnableRule" />
+      </EnableRules>
+      <DisplayRules />
+      <Actions>
+        <JavaScriptFunction FunctionName="searchlostitem" Library="$webresource:crb6a_searchLostItem">
+          <CrmParameter Value="PrimaryControl" />
+          <CrmParameter Value="SelectedControlSelectedItemIds" />
+        </JavaScriptFunction>
+      </Actions>
+    </CommandDefinition>
+  </CommandDefinitions>
+  <RuleDefinitions>
+    <TabDisplayRules />
+    <DisplayRules />
+    <EnableRules>
+      <EnableRule Id="custom.custom_lostorfound.EnableRule0.EnableRule">
+        <SelectionCountRule AppliesTo="SelectedEntity" Minimum="1" Maximum="1" />
+      </EnableRule>
+    </EnableRules>
+  </RuleDefinitions>
+  <LocLabels>
+    <LocLabel Id="custom.custom_lostorfound.Button2.Button.LabelText">
+      <Titles>
+        <Title description="Search lost Item" languagecode="1033" />
+      </Titles>
+    </LocLabel>
+    <LocLabel Id="custom.custom_lostorfound.Button2.Button.ToolTipDescription">
+      <Titles>
+        <Title description="Search lost Item" languagecode="1033" />
+      </Titles>
+    </LocLabel>
+    <LocLabel Id="custom.custom_lostorfound.Button2.Button.ToolTipTitle">
+      <Titles>
+        <Title description="Search lost Item" languagecode="1033" />
+      </Titles>
+    </LocLabel>
+  </LocLabels>
+</RibbonDiffXml>
