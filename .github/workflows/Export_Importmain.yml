@@ -1,0 +1,164 @@
+name: solution-pipeline
+
+# One pipeline: export from DEV and branch, then import the same source into TEST and PRODUCTION
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'export = DEV to branch only; export-and-import = also deploy to TEST and PROD'
+        required: true
+        default: 'export-and-import'
+        type: choice
+        options:
+          - export
+          - export-and-import
+      solution_name:
+        description: 'Unique name of the solution in Power Platform'
+        required: true
+        default: 'Practice'
+      source_branch:
+        description: 'Branch to import from (leave empty to use the branch created by this run)'
+        required: false
+        default: ''
+
+env:
+  DEV_ENVIRONMENT_URL: 'https://org2d228310.crm8.dynamics.com'   # DEV URL (not secret)
+  CLIENT_ID: 'd714206b-31da-4bca-a26c-bf4eab50c4f4'              # Application (client) ID
+  TENANT_ID: 'bd1f86ae-c34f-4f01-8c94-84683d6627c2'              # Directory (tenant) ID
+
+jobs:
+  # ---------- Job 1: export from DEV, unpack, commit to a branch ----------
+  export:
+    runs-on: windows-latest
+    permissions:
+      contents: write
+    outputs:
+      branch: ${{ steps.branch.outputs.name }}
+    steps:
+      - name: Check out the repository
+        uses: actions/checkout@v4
+
+      - name: Set up .NET
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '8.0.x'
+
+      - name: Install Power Platform CLI
+        shell: pwsh
+        run: |
+          dotnet tool install --global Microsoft.PowerApps.CLI.Tool
+          "$env:USERPROFILE\.dotnet\tools" | Out-File -FilePath $env:GITHUB_PATH -Encoding utf8 -Append
+          pac help
+
+      - name: Authenticate to DEV
+        shell: pwsh
+        env:
+          CLIENT_SECRET: ${{ secrets.PARACTICE_PIPELINE }}
+        run: |
+          pac auth create --url $env:DEV_ENVIRONMENT_URL `
+            --applicationId $env:CLIENT_ID `
+            --clientSecret $env:CLIENT_SECRET `
+            --tenant $env:TENANT_ID
+          pac org who
+
+      - name: Export the solution (unmanaged)
+        shell: pwsh
+        run: |
+          New-Item -ItemType Directory -Force -Path out/exported | Out-Null
+          pac solution export --name "${{ inputs.solution_name }}" `
+            --path "out/exported/${{ inputs.solution_name }}.zip" `
+            --managed false --overwrite
+
+      - name: Unpack into source files
+        shell: pwsh
+        run: |
+          pac solution unpack `
+            --zipfile "out/exported/${{ inputs.solution_name }}.zip" `
+            --folder "solutions/${{ inputs.solution_name }}" `
+            --packagetype Unmanaged `
+            --allowDelete true --allowWrite true --clobber
+
+      - name: Scan for secrets before commit
+        shell: pwsh
+        run: |
+          $pattern = 'client_secret|clientsecret|Bearer\s+[A-Za-z0-9\-_.]{20,}'
+          $hits = Get-ChildItem -Recurse -Path "solutions/${{ inputs.solution_name }}" -File |
+                  Select-String -Pattern $pattern
+          if ($hits) {
+            $hits | ForEach-Object { Write-Host "Possible secret: $($_.Path):$($_.LineNumber)" }
+            throw "Secret-like values found. Fix the flow before committing."
+          }
+
+      - name: Commit and push to a new branch
+        id: branch
+        shell: pwsh
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+
+          $branch = "solution/${{ inputs.solution_name }}-${{ github.run_number }}"
+          git checkout -b $branch
+          git add "solutions/${{ inputs.solution_name }}"
+
+          git diff --cached --quiet
+          if ($LASTEXITCODE -eq 0) {
+            Write-Host "No changes to the solution. Nothing to commit."
+          } else {
+            git commit -m "Export ${{ inputs.solution_name }} from DEV (run ${{ github.run_number }})"
+            git push origin $branch
+          }
+          "name=$branch" | Out-File -FilePath $env:GITHUB_OUTPUT -Encoding utf8 -Append
+
+  # ---------- Job 2: import the same source into TEST ----------
+  import-to-test:
+    needs: export
+    if: ${{ inputs.mode == 'export-and-import' }}
+    runs-on: windows-latest
+    environment: test
+    steps:
+      - name: Check out the solution branch
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ inputs.source_branch != '' && inputs.source_branch || needs.export.outputs.branch }}
+
+      - name: Set up .NET
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '8.0.x'
+
+      - name: Install Power Platform CLI
+        shell: pwsh
+        run: |
+          dotnet tool install --global Microsoft.PowerApps.CLI.Tool
+          "$env:USERPROFILE\.dotnet\tools" | Out-File -FilePath $env:GITHUB_PATH -Encoding utf8 -Append
+          pac help
+
+      - name: Pack the unmanaged solution from source
+        shell: pwsh
+        run: |
+          New-Item -ItemType Directory -Force -Path out | Out-Null
+          pac solution pack `
+            --zipfile "out/${{ inputs.solution_name }}.zip" `
+            --folder "solutions/${{ inputs.solution_name }}" `
+            --packagetype Unmanaged
+
+      - name: Authenticate to TEST
+        shell: pwsh
+        env:
+          CLIENT_SECRET: ${{ secrets.PARACTICE_PIPELINE }}
+          TEST_ENVIRONMENT_URL: 'https://org0275bbcd.crm8.dynamics.com'
+        run: |
+          pac auth create --url $env:TEST_ENVIRONMENT_URL `
+            --applicationId $env:CLIENT_ID `
+            --clientSecret $env:CLIENT_SECRET `
+            --tenant $env:TENANT_ID
+          pac org who
+
+      - name: Import into TEST and publish
+        shell: pwsh
+        run: |
+          pac solution import `
+            --path "out/${{ inputs.solution_name }}.zip" `
+            --activate-plugins true `
+            --force-overwrite `
+            --publish-changes true
