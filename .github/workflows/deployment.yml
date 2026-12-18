@@ -10,7 +10,7 @@ on:
         default: 'ALMLab'
 
 env:
-  ENVIRONMENT_URL: 'https://org2d228310.crm8.dynamics.com'   # edit this
+  ENVIRONMENT_URL: 'https://org2d228310.crm8.dynamics.com'
   CLIENT_ID: 'd714206b-31da-4bca-a26c-bf4eab50c4f4'           # Application (client) ID
   TENANT_ID: 'bd1f86ae-c34f-4f01-8c94-84683d6627c2'           # Directory (tenant) ID
 
@@ -24,8 +24,18 @@ jobs:
       - name: Check out the repository
         uses: actions/checkout@v4
 
+      - name: Set up .NET
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '8.0.x'
+
       - name: Install Power Platform CLI
-        uses: microsoft/powerplatform-actions/actions-install@v1
+        shell: pwsh
+        run: |
+          dotnet tool install --global Microsoft.PowerApps.CLI.Tool
+          # Add the tools folder to the PATH for all later steps
+          "$env:USERPROFILE\.dotnet\tools" | Out-File -FilePath $env:GITHUB_PATH -Encoding utf8 -Append
+          pac help
 
       - name: Authenticate to DEV with the service principal
         shell: pwsh
