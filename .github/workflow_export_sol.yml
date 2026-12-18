@@ -1,0 +1,75 @@
+name: export-and-branch-solution
+
+# Export a solution from DEV, unpack it, and push the source to a new branch
+on:
+  workflow_dispatch:
+    inputs:
+      solution_name:
+        description: 'Unique name of the solution in Power Platform'
+        required: true
+        default: 'ALMLab'
+
+env:
+  ENVIRONMENT_URL: 'https://org2d228310.crm8.dynamics.com'   # edit this
+  CLIENT_ID: 'd714206b-31da-4bca-a26c-bf4eab50c4f4'           # Application (client) ID
+  TENANT_ID: 'bd1f86ae-c34f-4f01-8c94-84683d6627c2'           # Directory (tenant) ID
+
+jobs:
+  export:
+    runs-on: windows-latest
+    permissions:
+      contents: write          # needed to push the new branch
+
+    steps:
+      - name: Check out the repository
+        uses: actions/checkout@v4
+
+      - name: Install Power Platform CLI
+        uses: microsoft/powerplatform-actions/actions-install@v1
+
+      - name: Authenticate to DEV with the service principal
+        shell: pwsh
+        env:
+          CLIENT_SECRET: ${{ secrets.PARACTICE_PIPELINE }}
+        run: |
+          pac auth create --url $env:ENVIRONMENT_URL `
+            --applicationId $env:CLIENT_ID `
+            --clientSecret $env:CLIENT_SECRET `
+            --tenant $env:TENANT_ID
+          pac org who
+
+      - name: Export the solution (unmanaged)
+        shell: pwsh
+        run: |
+          New-Item -ItemType Directory -Force -Path out/exported | Out-Null
+          pac solution export --name "${{ inputs.solution_name }}" `
+            --path "out/exported/${{ inputs.solution_name }}.zip" `
+            --managed false --overwrite
+
+      - name: Unpack the solution into source files
+        shell: pwsh
+        run: |
+          pac solution unpack `
+            --zipfile "out/exported/${{ inputs.solution_name }}.zip" `
+            --folder "solutions/${{ inputs.solution_name }}" `
+            --packagetype Unmanaged `
+            --allowDelete true --allowWrite true --clobber
+
+      - name: Commit and push to a new branch
+        shell: pwsh
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+
+          $branch = "solution/${{ inputs.solution_name }}-${{ github.run_number }}"
+          git checkout -b $branch
+          git add "solutions/${{ inputs.solution_name }}"
+
+          git diff --cached --quiet
+          if ($LASTEXITCODE -eq 0) {
+            Write-Host "No changes to the solution. Nothing to commit."
+            exit 0
+          }
+
+          git commit -m "Export ${{ inputs.solution_name }} from DEV (run ${{ github.run_number }})"
+          git push origin $branch
